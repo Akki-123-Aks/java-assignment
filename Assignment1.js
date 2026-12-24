@@ -1,0 +1,20 @@
+let name="anjali"
+console.log(name);
+let rollno=56;
+let group="mscs";
+let place=null;
+let dob;
+console.log(rollno);
+console.log(group);
+const name1="ashwini";
+const rollno1=45;
+const group1="msds";
+console.log(name1);
+console.log(rollno1);
+console.log(group1);
+console.log(typeof name);
+console.log(typeof rollno);
+console.log(typeof group);
+name="akshitha";
+console.log(typeof place);
+console.log(typeof dob);
